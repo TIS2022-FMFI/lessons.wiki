@@ -13,5 +13,6 @@ Nabudúce:
 
 * začať pracovať s Ruby
 * začať pracovať s Dockerom
+* každý nakreslí návrh a porovná sa
 * spísať otázky na zadávateľa
 * čakať na zadávateľa (28.10. online stretnutie)
