@@ -6,7 +6,7 @@ Program stretnutia:
 * rozdelenie úloh (Andrea - komunikácia, Eva - práca, Jakub Murin - implementácia, Jakub Vojtek - dokumentácia)
 * poznámky so zadávateľom hodené na done
 * opravený katalóg požiadaviek
-* začať nahadzovať issues z návrhu (stránka predmetu)
+* nahadzovať issues z návrhu (stránka predmetu)
 * poslaný e-mail technikovi
 
 Nabudúce:
