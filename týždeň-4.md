@@ -1,4 +1,4 @@
-Prítomní: všetci
+Prítomní: všetci <br>
 Dátum: 20.10.
 
 Program stretnutia:
