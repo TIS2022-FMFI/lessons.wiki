@@ -1,4 +1,4 @@
-Prítomní: všetci Dátum: 1.12.
+Prítomní: všetci Dátum: 3.12.
 
 Program stretnutia:
 
