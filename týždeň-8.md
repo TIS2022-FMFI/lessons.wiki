@@ -8,10 +8,13 @@ Program stretnutia:
 * komponentný diagram - dokončiť (Jakub V.)
 * dokončiť dokument Návrh (Andrea)
 * riešiť implementačný plán - všetci
+* riešiť testovacie scenáre - všetci
 
 Nabudúce:
 
-* máš už ako tak dokončený Návrh (upraviť detaily)
+* mať už ako tak dokončený Návrh (upraviť detaily)
+* mať dokončený dokument Plán implementácie (upraviť detaily)
+* mať dokončený dokument Testovacie scenáre (upraviť detaily)
 * mať všetky diagramy vo finálnej verzii
 * rozdeliť úlohy na kódenie
 * začať na tom pracovať
